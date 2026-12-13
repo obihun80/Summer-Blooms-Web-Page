@@ -928,3 +928,14 @@ main{
     max-height: none;
   }
 }
+
+.contact-email{
+  color: #3f5f52;
+  text-decoration: underline;
+  text-underline-offset: 0.14em;
+}
+
+.contact-email:hover,
+.contact-email:focus-visible{
+  opacity: 0.85;
+}
