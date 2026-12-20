@@ -939,3 +939,20 @@ main{
 .contact-email:focus-visible{
   opacity: 0.85;
 }
+
+.concerts-page .director-text .concert-donation{
+  text-align: center;
+  text-justify: auto;
+  -webkit-hyphens: none;
+  hyphens: none;
+}
+
+.concerts-page .director-text p.concert-donation{
+  display: block;
+  width: 100%;
+  margin: 0 auto 1rem;
+  text-align: center !important;
+  text-justify: auto;
+  -webkit-hyphens: none;
+  hyphens: none;
+}
