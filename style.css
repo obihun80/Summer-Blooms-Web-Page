@@ -301,7 +301,7 @@ main{
 }
 
 .concerts-page{
-  --concert-content-width: 680px;
+  --concert-content-width: 600px;
 }
 
 .concerts-page .director-text,
@@ -309,6 +309,19 @@ main{
 .concerts-page .concerts-divider{
   width: 100%;
   max-width: var(--concert-content-width);
+}
+
+.concerts-page .concert-description{
+  max-width: 56ch;
+  margin: 0 auto 1.1rem;
+  font-family: var(--serif);
+  font-size: clamp(1.25rem, 1.45vw, 1.45rem);
+  font-weight: 400;
+  line-height: 1.55;
+  letter-spacing: var(--ls-normal);
+  text-align: center;
+  text-justify: auto;
+  hyphens: none;
 }
 
 .auditions-page .director-text p,
